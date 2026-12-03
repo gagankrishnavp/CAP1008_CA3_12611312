@@ -1,0 +1,9 @@
+double* convertTemperature(double celsius, int* returnSize) {
+    double k=celsius+273.15;
+    double f=celsius*1.80+32.00;
+    double*r=(double*)malloc(2*sizeof(double));
+    r[0]=k;
+    r[1]=f;
+    *returnSize=2;
+    return r;
+}
